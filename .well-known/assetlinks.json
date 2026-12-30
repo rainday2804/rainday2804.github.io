@@ -1,12 +1,8 @@
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "io.github.rainday2804.twa",
-      "sha256_cert_fingerprints": [
-        "AA:BB:CC:..."
-      ]
-    }
-  }
-]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.rainday2804.twa",
+        "sha256_cert_fingerprints": ["01:5D:EE:8C:55:D2:D4:E6:15:E3:24:F1:7F:55:65:4F:1A:BC:9C:15:84:A3:4B:39:24:30:69:05:DA:CB:CD:1E"]
+      }
+    }]
